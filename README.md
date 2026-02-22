@@ -36,10 +36,9 @@ Para rodar este projeto em sua máquina local, siga os passos abaixo:
 
 1.  **Clone o repositório:**
     ```bash
-    git clone https://github.com/seu-usuario/projeto-calculadora-freelancer.git
+    git clone https://github.com/kris-sand0/Projeto-Calculadora-Freelancer.git
     cd projeto-calculadora-freelancer
     ```
-    *(Nota: Altere `https://github.com/seu-usuario/projeto-calculadora-freelancer.git` para o URL real do seu repositório.)*
 
 2.  **Instale as dependências:**
     ```bash
@@ -63,5 +62,6 @@ Para rodar este projeto em sua máquina local, siga os passos abaixo:
     npm run preview
     ```
     Isso iniciará um servidor para servir os arquivos da build de produção.
+
 
 
