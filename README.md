@@ -1,8 +1,5 @@
 # Calculadora de Sustentabilidade Freelancer 2026
 
-![Calculadora Freelancer Screenshot](public/screenshot.png) 
-*(Nota: A imagem `screenshot.png` precisa ser criada/adicionada ao diretório `public/` para ser exibida.)*
-
 Uma ferramenta interativa projetada para ajudar freelancers a calcular seu preço mínimo viável por hora, garantindo sustentabilidade financeira. A calculadora considera suas metas financeiras, custos operacionais e capacidade de trabalho para fornecer uma análise detalhada e um valor de tarifa recomendado.
 
 ## 🚀 Funcionalidades
@@ -66,4 +63,5 @@ Para rodar este projeto em sua máquina local, siga os passos abaixo:
     npm run preview
     ```
     Isso iniciará um servidor para servir os arquivos da build de produção.
+
 
